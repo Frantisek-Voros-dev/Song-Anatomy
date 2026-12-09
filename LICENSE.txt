@@ -1,0 +1,157 @@
+================================================================================
+SONG ANATOMY — SOFTWARE LICENSE AGREEMENT (FREEWARE)
+Copyright © 2026 Vörös František. All rights reserved.
+Languages: English | Slovenčina | Čeština | Magyar | Polski | Deutsch | Español | Français
+================================================================================
+
+
+[EN] ENGLISH — SOFTWARE LICENSE AGREEMENT (FREEWARE)
+--------------------------------------------------------------------------------
+Song Anatomy — Copyright © 2026 Vörös František. All rights reserved.
+
+1. Grant of License:
+The author grants you a non-exclusive, non-transferable, royalty-free license to download, install, and use this software for personal, educational, and non-commercial purposes.
+
+2. Redistribution:
+You are permitted to share and redistribute the original, unmodified installation package (.zip / .exe) free of charge, provided that this copyright notice and all accompanying documentation remain intact.
+
+3. Restrictions (What is NOT allowed):
+- You may NOT sell, rent, lease, sublicense, or charge any fee for this software or its distribution.
+- You may NOT modify, adapt, translate, reverse engineer, decompile, or disassemble the executable file or attempt to extract its source code.
+- You may NOT remove or alter any copyright notices, author credits, version information, the name Song Anatomy, contact details, the official download link (GitHub), or the Ko-fi support link inside the software or generated PDF reports.
+
+4. Disclaimer of Warranty:
+This software is provided "AS IS", without warranty of any kind, express or implied. The author is not liable for any damages, data loss, or issues arising from the use of this software.
+
+
+[SK] SLOVENČINA — LICENČNÁ ZMLUVA NA SOFTVÉR (FREEWARE)
+--------------------------------------------------------------------------------
+Song Anatomy — Copyright © 2026 Vörös František. Všetky práva vyhradené.
+
+1. Udelenie licencie:
+Autor vám udeľuje nevýhradnú, neprenosnú a bezplatnú licenciu na stiahnutie, inštaláciu a používanie tohto softvéru na osobné, vzdelávacie a nekomerčné účely.
+
+2. Šírenie softvéru:
+Pôvodný, neupravený balíček programu (.zip / .exe) môžete bezplatne zdieľať a šíriť ďalej za predpokladu, že toto oznámenie o autorských právach a sprievodná dokumentácia zostanú zachované v plnom rozsahu.
+
+3. Obmedzenia (Čo je ZAKÁZANÉ):
+- Program NESMIETE predávať, prenajímať, ďalej licencovať ani za jeho poskytnutie účtovať akékoľvek poplatky.
+- Program NESMIETE upravovať, meniť, spätne analyzovať (reverse engineering), dekompilovať ani sa pokúšať získať jeho zdrojový kód zo spustiteľného súboru.
+- NESMIETE odstraňovať ani upravovať údaje o autorovi, autorských právach, verzii, názov Song Anatomy, kontaktné údaje, odkaz na oficiálne stiahnutie (GitHub) ani odkaz na Ko-fi v samotnom programe alebo vo vygenerovaných PDF reportoch.
+
+4. Vylúčenie záruky:
+Tento softvér sa poskytuje „TAK AKO JE“ (AS IS) bez akejkoľvek výslovnej alebo implicitnej záruky. Autor nenesie zodpovednosť za prípadné škody, stratu dát alebo problémy vzniknuté používaním tohto softvéru.
+
+
+[CS] ČEŠTINA — LICENČNÍ SMLOUVA NA SOFTWARE (FREEWARE)
+--------------------------------------------------------------------------------
+Song Anatomy — Copyright © 2026 Vörös František. Všechna práva vyhrazena.
+
+1. Udělení licence:
+Autor vám uděluje nevýhradní, nepřenosnou a bezplatnou licenci ke stažení, instalaci a používání tohoto softwaru pro osobní, vzdělávací a nekomerční účely.
+
+2. Šíření softwaru:
+Původní, nezměněný balíček programu (.zip / .exe) můžete bezplatně sdílet a šířit dále za předpokladu, že toto oznámení o autorských právech a doprovodná dokumentace zůstanou zachovány v plném rozsahu.
+
+3. Omezení (Co je ZAKÁZÁNO):
+- Program NESMÍTE prodávat, pronajímat, dále licencovat ani za jeho poskytnutí účtovat jakékoli poplatky.
+- Program NESMÍTE upravovat, měnit, zpětně analyzovat (reverse engineering), dekompilovat ani se pokoušet získat jeho zdrojový kód ze spustitelného souboru.
+- NESMÍTE odstraňovat ani upravovat údaje o autorovi, autorských právech, verzi, název Song Anatomy, kontaktní údaje, odkaz na oficiální stažení (GitHub) ani odkaz na Ko-fi v samotném programu nebo ve vygenerovaných PDF reportech.
+
+4. Vyloučení záruky:
+Tento software je poskytován „TAK JAK JE“ (AS IS) bez jakékoli výslovné nebo implicitní záruky. Autor nenese odpovědnost za případné škody, ztrátu dat nebo problémy vzniklé používáním tohoto softwaru.
+
+
+[HU] MAGYAR — SZOFTVERLICENC-SZERZŐDÉS (FREEWARE)
+--------------------------------------------------------------------------------
+Song Anatomy — Copyright © 2026 Vörös František. Minden jog fenntartva.
+
+1. Licenc megadása:
+A szerző nem kizárólagos, nem átruházható, jogdíjmentes licencet ad Önnek a szoftver letöltésére, telepítésére és személyes, oktatási, valamint nem kereskedelmi célú használatára.
+
+2. Terjesztés:
+Az eredeti, változatlan telepítőcsomagot (.zip / .exe) ingyenesen megoszthatja és terjesztheti, feltéve, hogy ez a szerzői jogi nyilatkozat és minden kísérő dokumentáció hiánytalanul megmarad.
+
+3. Korlátozások (Mi TILOS):
+- TILOS a szoftvert eladni, bérbe adni, allicencbe adni, vagy annak terjesztéséért bármilyen díjat felszámítani.
+- TILOS a futtatható fájlt módosítani, lefordítani, visszafejteni (reverse engineering), dekompilálni, vagy megkísérelni a forráskód kinyerését.
+- TILOS eltávolítani vagy módosítani a szerzői jogi nyilatkozatokat, a szerző adatait, a verziószámot, a Song Anatomy nevet, a kapcsolattartási adatokat, a hivatalos letöltési hivatkozást (GitHub) vagy a Ko-fi támogatási hivatkozást a programban vagy a generált PDF jelentésekben.
+
+4. Garancia kizárása:
+Ez a szoftver „AHOGY VAN” (AS IS) alapon kerül átadásra, mindenféle kifejezett vagy hallgatólagos garancia nélkül. A szerző nem vállal felelősséget a szoftver használatából eredő károkért, adatvesztésért vagy egyéb problémákért.
+
+
+[PL] POLSKI — UMOWA LICENCYJNA NA OPROGRAMOWANIE (FREEWARE)
+--------------------------------------------------------------------------------
+Song Anatomy — Copyright © 2026 Vörös František. Wszelkie prawa zastrzeżone.
+
+1. Udzielenie licencji:
+Autor udziela użytkownikowi niewyłącznej, niezbywalnej i bezpłatnej licencji na pobieranie, instalowanie oraz używanie tego oprogramowania do celów osobistych, edukacyjnych i niekomercyjnych.
+
+2. Rozpowszechnianie:
+Zezwala się na bezpłatne udostępnianie i rozpowszechnianie oryginalnego, niezmienionego pakietu instalacyjnego (.zip / .exe), pod warunkiem zachowania w całości niniejszej informacji o prawach autorskich oraz towarzyszącej dokumentacji.
+
+3. Ograniczenia (Co jest ZABRONIONE):
+- ZABRANIA SIĘ sprzedaży, wynajmu, dzierżawy, sublicencjonowania oraz pobierania jakichkolwiek opłat za to oprogramowanie lub jego dystrybucję.
+- ZABRANIA SIĘ modyfikowania, adaptowania, tłumaczenia, inżynierii wstecznej, dekompilacji pliku wykonywalnego oraz prób wyodrębnienia jego kodu źródłowego.
+- ZABRANIA SIĘ usuwania lub zmieniania informacji o prawach autorskich, danych autora, numeru wersji, nazwy Song Anatomy, danych kontaktowych, linku do oficjalnego pobierania (GitHub) oraz linku wsparcia Ko-fi w programie lub w wygenerowanych raportach PDF.
+
+4. Wyłączenie gwarancji:
+Oprogramowanie dostarczane jest w stanie „TAK JAK JEST” (AS IS), bez jakiejkolwiek gwarancji wyraźnej lub dorozumianej. Autor nie ponosi odpowiedzialności za jakiekolwiek szkody, utratę danych lub problemy wynikające z użytkowania tego oprogramowania.
+
+
+[DE] DEUTSCH — SOFTWARELIZENZVERTRAG (FREEWARE)
+--------------------------------------------------------------------------------
+Song Anatomy — Copyright © 2026 Vörös František. Alle Rechte vorbehalten.
+
+1. Lizenzgewährung:
+Der Autor gewährt Ihnen eine nicht-exklusive, nicht übertragbare und gebührenfreie Lizenz zum Herunterladen, Installieren und Nutzen dieser Software für persönliche, schulische und nicht-kommerzielle Zwecke.
+
+2. Weitergabe:
+Sie dürfen das ursprüngliche, unveränderte Installationspaket (.zip / .exe) kostenlos teilen und weitergeben, sofern dieser Urheberrechtshinweis und die gesamte Begleitdokumentation vollständig erhalten bleiben.
+
+3. Einschränkungen (Was NICHT erlaubt ist):
+- Sie dürfen diese Software NICHT verkaufen, vermieten, verleasen, unterlizenzieren oder Gebühren für deren Weitergabe verlangen.
+- Sie dürfen die ausführbare Datei NICHT verändern, anpassen, übersetzen, zurückentwickeln (Reverse Engineering), dekompilieren oder versuchen, den Quellcode zu extrahieren.
+- Sie dürfen Urheberrechtshinweise, Autorenangaben, Versionsinformationen, den Namen Song Anatomy, Kontaktdaten, den offiziellen Download-Link (GitHub) oder den Ko-fi-Unterstützungslink innerhalb der Software oder in generierten PDF-Berichten NICHT entfernen oder verändern.
+
+4. Gewährleistungsausschluss:
+Diese Software wird „WIE BESEHEN“ (AS IS) ohne jegliche ausdrückliche oder stillschweigende Gewährleistung bereitgestellt. Der Autor haftet nicht für Schäden, Datenverlust oder Probleme, die aus der Nutzung dieser Software entstehen.
+
+
+[ES] ESPAÑOL — ACUERDO DE LICENCIA DE SOFTWARE (FREEWARE)
+--------------------------------------------------------------------------------
+Song Anatomy — Copyright © 2026 Vörös František. Todos los derechos reservados.
+
+1. Concesión de licencia:
+El autor le otorga una licencia no exclusiva, intransferible y gratuita para descargar, instalar y utilizar este software con fines personales, educativos y no comerciales.
+
+2. Redistribución:
+Se permite compartir y redistribuir el paquete de instalación original y sin modificar (.zip / .exe) de forma gratuita, siempre que se mantengan intactos este aviso de derechos de autor y toda la documentación adjunta.
+
+3. Restricciones (Lo que NO está permitido):
+- NO puede vender, alquilar, arrendar, sublicenciar ni cobrar ninguna tarifa por este software o su distribución.
+- NO puede modificar, adaptar, traducir, aplicar ingeniería inversa, descompilar ni desensamblar el archivo ejecutable ni intentar extraer su código fuente.
+- NO puede eliminar ni alterar los avisos de derechos de autor, los créditos del autor, la información de versión, el nombre Song Anatomy, los datos de contacto, el enlace de descarga oficial (GitHub) ni el enlace de apoyo de Ko-fi dentro del software o en los informes PDF generados.
+
+4. Exención de garantía:
+Este software se proporciona «TAL CUAL» (AS IS), sin garantía de ningún tipo, expresa o implícita. El autor no se hace responsable de ningún daño, pérdida de datos o problema derivado del uso de este software.
+
+
+[FR] FRANÇAIS — CONTRAT DE LICENCE LOGICIELLE (FREEWARE)
+--------------------------------------------------------------------------------
+Song Anatomy — Copyright © 2026 Vörös František. Tous droits réservés.
+
+1. Concession de licence :
+L'auteur vous accorde une licence non exclusive, non transférable et gratuite pour télécharger, installer et utiliser ce logiciel à des fins personnelles, éducatives et non commerciales.
+
+2. Redistribution :
+Vous êtes autorisé à partager et redistribuer gratuitement le package d'installation original et non modifié (.zip / .exe), à condition que cette mention de droit d'auteur et toute la documentation associée restent intactes.
+
+3. Restrictions (Ce qui est INTERDIT) :
+- Vous ne devez PAS vendre, louer, céder à bail, concéder en sous-licence ni facturer de frais pour ce logiciel ou sa distribution.
+- Vous ne devez PAS modifier, adapter, traduire, rétro-concevoir, décompiler ou désassembler le fichier exécutable, ni tenter d'en extraire le code source.
+- Vous ne devez PAS supprimer ni modifier les mentions de droit d'auteur, les crédits de l'auteur, les informations de version, le nom Song Anatomy, les coordonnées, le lien de téléchargement officiel (GitHub) ou le lien de soutien Ko-fi dans le logiciel ou dans les rapports PDF générés.
+
+4. Exclusion de garantie :
+Ce logiciel est fourni « TEL QUEL » (AS IS), sans garantie d'aucune sorte, expresse ou implicite. L'auteur ne saurait être tenu responsable des dommages, pertes de données ou problèmes résultant de l'utilisation de ce logiciel.
